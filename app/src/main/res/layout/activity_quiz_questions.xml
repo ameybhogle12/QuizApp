@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#fff"
+    tools:context=".QuizQuestionsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="On which Island did we meet Captian Smoker?"
+            android:gravity="center"
+            android:textSize="25dp"
+            android:textColor="#2C2C2C"
+            android:layout_margin="10dp"/>
+
+        <ImageView
+            android:id="@+id/iv_image"
+            android:layout_width="wrap_content"
+            android:layout_height="205dp"
+            android:layout_marginTop="1dp"
+            tools:src="@drawable/smoker"
+            android:contentDescription="Quiz Image"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginTop="1dp">
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_weight="1"
+                android:indeterminate="false"
+                android:max="5"
+                android:minHeight="50dp"
+                android:progress="0"/>
+
+            <TextView
+                android:id="@+id/tv_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="0/5"
+                android:padding="15dp"
+                android:textSize="14sp"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_optionOne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Option One"
+            android:background="@drawable/border"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:textColor="#2C2C2C"
+            android:layout_margin="10dp"
+            android:padding="15dp"/>
+
+        <TextView
+            android:id="@+id/tv_optionTwo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Option Two"
+            android:background="@drawable/border"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:textColor="#2C2C2C"
+            android:layout_margin="10dp"
+            android:padding="15dp"/>
+
+        <TextView
+            android:id="@+id/tv_optionThree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Option Three"
+            android:background="@drawable/border"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:textColor="#2C2C2C"
+            android:layout_margin="10dp"
+            android:padding="15dp"/>
+
+        <TextView
+            android:id="@+id/tv_optionFour"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Option Four"
+            android:background="@drawable/border"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:textColor="#2C2C2C"
+            android:layout_margin="10dp"
+            android:padding="15dp"/>
+        
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:background="@color/design_default_color_on_primary"
+            android:text="@string/submit"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+</ScrollView>
